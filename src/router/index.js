@@ -1,8 +1,10 @@
 import React from 'react'
-import { createNativeStackNavigator } from '@react-navigation/native-stack';
+import { createNativeStackNavigator } from
+    '@react-navigation/native-stack';
 import { Splash, Home, Add, Profile, Login, Register } from "../screens"
-import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
-import BottomNavigator from '../../components/besar/BottomNavigator';
+import { createBottomTabNavigator } from
+    '@react-navigation/bottom-tabs';
+import { BottomNavigator } from '../../components/besar';
 import EditNote from '../screens/EditNote';
 const Stack = createNativeStackNavigator();
 const Tab = createBottomTabNavigator();

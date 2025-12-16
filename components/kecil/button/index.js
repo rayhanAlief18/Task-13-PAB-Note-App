@@ -5,7 +5,7 @@ const Button = ({ padding, title, onPress, fontSize }) => {
         <Pressable onPress={onPress} padding={padding}
             backgroundColor="$green600" borderRadius={"$xl"} my={"$3"}>
             <Text color="$white" textAlign="center" fontSize={fontSize ?
-                fontSize : "$lg"}>{title}</Text>
+                fontSize : "$lg"}>{title}sss</Text>
         </Pressable>
     );
 };

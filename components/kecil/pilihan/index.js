@@ -10,15 +10,12 @@ const Pilihan = ({ label, datas, width, height, fontSize, selectedValue,
         return (
             <>
                 <FormControlLabel marginTop={"$10"}>
-                    <Text fontSize={fontSize ? fontSize : "$lg"}>{label}
-                        :</Text>
+                    <Text fontSize={fontSize ? fontSize : "$lg"}>{label} :</Text>
                 </FormControlLabel>
-                <Select onValueChange={onValueChange}
-                    selectedValue={selectedValue}>
+                <Select onValueChange={onValueChange} selectedValue={selectedValue}>
                     <SelectTrigger>
-                        <SelectInput fontSize={fontSize ? fontSize : "$lg"}
-                            placeholder="-- Pilih ---" width={width} height={height ? height : "$40"}
-                            color="$black" />
+                        <SelectInput fontSize={fontSize ? fontSize : "$lg"} placeholder="--
+    Pilih ---" width={width} height={height ? height : "$40"} color="$black" />
                     </SelectTrigger>
                     <SelectPortal>
                         <SelectBackdrop />
@@ -27,8 +24,8 @@ const Pilihan = ({ label, datas, width, height, fontSize, selectedValue,
                                 borderRadius={"$sm"}>
                                 <SelectDragIndicator />
                             </SelectDragIndicatorWrapper>
-                            {datas && datas.map((data, index) =>
-                                (<SelectItem key={index} label={data} value={data} />))}
+                            <SelectItem label="Progress" value="progress" />
+                            <SelectItem label="Done" value="done" />
                         </SelectContent>
                     </SelectPortal>
                 </Select>
@@ -38,15 +35,12 @@ const Pilihan = ({ label, datas, width, height, fontSize, selectedValue,
         return (
             <>
                 <FormControlLabel marginTop={"$10"}>
-                    <Text fontSize={fontSize ? fontSize : "$lg"}>{label}
-                        :</Text>
+                    <Text fontSize={fontSize ? fontSize : "$lg"}>{label} :</Text>
                 </FormControlLabel>
-                <Select onValueChange={onValueChange}
-                    selectedValue={selectedValue}>
+                <Select onValueChange={onValueChange} selectedValue={selectedValue}>
                     <SelectTrigger>
-                        <SelectInput fontSize={fontSize ? fontSize : "$lg"}
-                            placeholder="-- Pilih ---" width={width} height={height ? height : "$40"}
-                            color="$black" />
+                        <SelectInput fontSize={fontSize ? fontSize : "$lg"} placeholder="--
+    Pilih ---" width={width} height={height ? height : "$40"} color="$black" />
                     </SelectTrigger>
                     <SelectPortal>
                         <SelectBackdrop />
@@ -55,8 +49,9 @@ const Pilihan = ({ label, datas, width, height, fontSize, selectedValue,
                                 borderRadius={"$sm"}>
                                 <SelectDragIndicator />
                             </SelectDragIndicatorWrapper>
-                            {datas && datas.map((data, index) =>
-                                (<SelectItem key={index} label={data} value={data} />))}
+                            {datas.map((data, index) => (
+                                <SelectItem key={index} label={data} value={data} />
+                            ))}
                         </SelectContent>
                     </SelectPortal>
                 </Select>
